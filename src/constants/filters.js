@@ -34,6 +34,7 @@ const FILTERS = {
     avalanche: "Avalanche",
     bitcoin: "Bitcoin",
     bsc: "BNB Chain",
+    bnb: "BNB Chain",
     cardano: "Cardano",
     celo: "Celo",
     cosmos: "Cosmos",
